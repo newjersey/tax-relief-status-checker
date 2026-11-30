@@ -15,6 +15,8 @@ export const buildYearRecord = (overrides?: Partial<YearRecord>): YearRecord => 
 
 export const paymentApprovedTransaction = { status: TransactionStatus.APPROVED };
 
+export const paymentProcessingTransaction = { status: TransactionStatus.PROCESSING };
+
 export const paymentSentTransaction = {
   status: TransactionStatus.PAYMENT_SENT,
   payment_details: {
