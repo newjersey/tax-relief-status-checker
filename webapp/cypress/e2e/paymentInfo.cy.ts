@@ -480,7 +480,7 @@ describe("when user has a STAY approved transaction", () => {
   describe("when there no other approved transactions", () => {
     it("displays the estimated payment status and amount for STAY", () => {
       cy.fixture("eligible_rebate_transaction.json").then((resp) => {
-        resp.records[0].anchor[0] = { status: "processing" };
+        resp.records[0].anchor[0] = {};
         cy.intercept("POST", "/api/status", {
           statusCode: 200,
           body: resp,
@@ -494,7 +494,7 @@ describe("when user has a STAY approved transaction", () => {
     });
     it("displays the estimated payment status and amount for STAY (<=$100)", () => {
       cy.fixture("eligible_rebate_transaction.json").then((resp) => {
-        resp.records[0].anchor[0] = { status: "processing" };
+        resp.records[0].anchor[0] = {};
         resp.records[0].stay_eligible_rebate = 95;
         cy.intercept("POST", "/api/status", {
           statusCode: 200,

@@ -28,7 +28,10 @@ export const shouldShowEstimatedTransaction = (
   if (anchorApproved) return EstimatedEligibilityType.ANCHOR_ELIGIBLE;
 
   if (stayApproved) {
-    if (ptrApprovedOrPaid && !hasAnchorPayment) {
+    if (
+      (ptrApprovedOrPaid && !hasAnchorPayment) ||
+      record.anchor[0]?.status === TransactionStatus.PROCESSING
+    ) {
       return EstimatedEligibilityType.NOT_ELIGIBLE;
     } else {
       return EstimatedEligibilityType.STAY_ELIGIBLE;

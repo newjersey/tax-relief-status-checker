@@ -136,6 +136,15 @@ describe("shouldShowEstimatedTransaction", () => {
       EstimatedEligibilityType.NOT_ELIGIBLE,
     );
   });
+  it("returns NOT_ELIGIBLE for a record with a STAY_NJ transaction that is approved, ANCHOR transaction processing", () => {
+    const record = buildYearRecord({
+      stay_nj: [paymentApprovedTransaction],
+      anchor: [paymentProcessingTransaction],
+    });
+    expect(shouldShowEstimatedTransaction(record, CurrentYear.YEAR2025)).toBe(
+      EstimatedEligibilityType.NOT_ELIGIBLE,
+    );
+  });
   it("returns NOT_ELIGIBLE for a record with a STAY_NJ transactions that is approved, a sent PTR transaction, but no ANCHOR transaction", () => {
     const record = buildYearRecord({
       stay_nj: [paymentApprovedTransaction],
