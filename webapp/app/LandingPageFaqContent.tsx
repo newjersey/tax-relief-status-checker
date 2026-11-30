@@ -13,12 +13,7 @@ export const LandingPageFaqContent = (): FaqItem[] => {
       handleToggle: () => fireEventWhenFaqOpened("faq_when_can_i_expect_my_application_status"),
     },
     {
-      title: (
-        <>
-          <span aria-hidden="true">{t("faq.no2025Application.title")}</span>
-          <span className="usa-sr-only">{t("faq.no2025Application.titleSR")}</span>
-        </>
-      ),
+      title: t("faq.no2025Application.title"),
       content: (
         <>
           <p>{t("faq.no2025Application.content.commonReasons")}</p>
