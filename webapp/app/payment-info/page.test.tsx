@@ -119,7 +119,7 @@ describe("showEarliestTransaction", () => {
   });
 
   it("returns nothing if there is no payment_details", () => {
-    expect(showRegularTransaction(error_payment_sent_transaction, TaxProgram.ANCHOR)).toBeNull;
+    expect(showRegularTransaction(error_payment_sent_transaction, TaxProgram.ANCHOR)).toBeNull();
   });
 });
 
@@ -137,7 +137,7 @@ describe("showUpdatedTransaction", () => {
   });
 
   it("returns nothing if there is no payment_details", () => {
-    expect(showUpdatedTransaction(error_payment_sent_transaction, TaxProgram.ANCHOR)).toBeNull;
+    expect(showUpdatedTransaction(error_payment_sent_transaction, TaxProgram.ANCHOR)).toBeNull();
   });
 });
 
@@ -167,7 +167,7 @@ describe("showAllTransactions", () => {
   });
 
   it("returns nothing if there is no payment_details", () => {
-    expect(showUpdatedTransaction(error_payment_sent_transaction, TaxProgram.ANCHOR)).toBeNull;
+    expect(showUpdatedTransaction(error_payment_sent_transaction, TaxProgram.ANCHOR)).toBeNull();
   });
 });
 

@@ -45,7 +45,7 @@ describe("shouldShowEstimatedTransaction", () => {
       EstimatedEligibilityType.STAY_ELIGIBLE,
     );
   });
-  it("returns STAY_ELIGIBLE for a record with a STAY_NJ transaction that is approved and a sent ANCHOR + PTR transactions", () => {
+  it("returns STAY_ELIGIBLE for a record with a STAY_NJ transaction that is approved and sent ANCHOR + PTR transactions", () => {
     const record = buildYearRecord({
       stay_nj: [paymentApprovedTransaction],
       anchor: [paymentSentTransaction],
@@ -55,7 +55,7 @@ describe("shouldShowEstimatedTransaction", () => {
       EstimatedEligibilityType.STAY_ELIGIBLE,
     );
   });
-  it("returns STAY_ELIGIBLE for a record with a STAY_NJ + PTR transactions that is approved and a sent ANCHOR transaction", () => {
+  it("returns STAY_ELIGIBLE for a record with a STAY_NJ + PTR transactions that are approved and a sent ANCHOR transaction", () => {
     const record = buildYearRecord({
       stay_nj: [paymentApprovedTransaction],
       anchor: [paymentSentTransaction],
@@ -65,7 +65,7 @@ describe("shouldShowEstimatedTransaction", () => {
       EstimatedEligibilityType.STAY_ELIGIBLE,
     );
   });
-  it("returns BOTH_ELIGIBLE for a record with a ANCHOR + STAY_NJ transactions that is approved but not sent", () => {
+  it("returns BOTH_ELIGIBLE for a record with a ANCHOR + STAY_NJ transactions that are approved but not sent", () => {
     const record = buildYearRecord({
       stay_nj: [paymentApprovedTransaction],
       anchor: [paymentApprovedTransaction],
@@ -74,7 +74,7 @@ describe("shouldShowEstimatedTransaction", () => {
       EstimatedEligibilityType.BOTH_ELIGIBLE,
     );
   });
-  it("returns BOTH_ELIGIBLE for a record with a ANCHOR + STAY_NJ transactions that is approved and a sent PTR transaction", () => {
+  it("returns BOTH_ELIGIBLE for a record with a ANCHOR + STAY_NJ transactions that are approved and a sent PTR transaction", () => {
     const record = buildYearRecord({
       stay_nj: [paymentApprovedTransaction],
       anchor: [paymentApprovedTransaction],
@@ -84,7 +84,7 @@ describe("shouldShowEstimatedTransaction", () => {
       EstimatedEligibilityType.BOTH_ELIGIBLE,
     );
   });
-  it("returns BOTH_ELIGIBLE for a record with a ANCHOR + STAY_NJ + PTR transactions that is approved but not send", () => {
+  it("returns BOTH_ELIGIBLE for a record with a ANCHOR + STAY_NJ + PTR transactions that are approved but not sent", () => {
     const record = buildYearRecord({
       stay_nj: [paymentApprovedTransaction],
       anchor: [paymentApprovedTransaction],
@@ -94,7 +94,7 @@ describe("shouldShowEstimatedTransaction", () => {
       EstimatedEligibilityType.BOTH_ELIGIBLE,
     );
   });
-  it("returns NOT_ELIGIBLE for a record with a STAY_NJ + PTR transactions that is approved but no ANCHOR transaction", () => {
+  it("returns NOT_ELIGIBLE for a record with a STAY_NJ + PTR transactions that are approved but no ANCHOR transaction", () => {
     const record = buildYearRecord({
       stay_nj: [paymentApprovedTransaction],
       ptr: [paymentApprovedTransaction],
