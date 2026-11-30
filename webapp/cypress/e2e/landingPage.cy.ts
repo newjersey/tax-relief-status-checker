@@ -114,7 +114,7 @@ it("should display api alert if records is empty in a 200 response", () => {
   });
 
   cy.contains("button", `Check Status`).click();
-  cy.contains("h2", "No 2025 application found").should("be.visible");
+  cy.contains("h2", "No application found for 2025").should("be.visible");
   cy.get("@gtag").should(
     "have.been.calledWith",
     "event",

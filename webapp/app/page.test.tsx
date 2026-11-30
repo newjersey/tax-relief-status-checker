@@ -137,7 +137,7 @@ describe("onSubmit handler", () => {
       await fillAndSubmitForm();
 
       expect(
-        screen.getByRole("heading", { name: "No 2025 application found" }),
+        screen.getByRole("heading", { name: "No application found for 2025" }),
       ).toBeInTheDocument();
       expect(mockPush).not.toHaveBeenCalled();
       expect(logGAEvent).toHaveBeenCalledWith("api_200_record_not_found");
