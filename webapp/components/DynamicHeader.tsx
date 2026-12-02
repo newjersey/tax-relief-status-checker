@@ -8,7 +8,7 @@ export function DynamicHeader() {
   const pathname = usePathname();
 
   // Show StatusCheckerHeader only on landing page
-  if (pathname === "/") {
+  if (pathname === "/" || pathname === "/missed-mailer") {
     return <LandingHeader />;
   }
 
