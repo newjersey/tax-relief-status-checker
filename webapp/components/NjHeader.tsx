@@ -29,6 +29,10 @@ export const NjHeader = () => (
                   <li>
                     <a href="https://nj.gov/governor/" target="_blank" rel="noopener">
                       Governor Mikie Sherrill
+                    </a>{" "}
+                    •{" "}
+                    <a href="https://www.nj.gov/governor/admin/ltgovernor/" rel="noopener">
+                      Lt. Governor Shirley U. Emehelu
                     </a>
                   </li>
                 </ul>

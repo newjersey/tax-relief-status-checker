@@ -61,6 +61,16 @@ export const NjFooter = () => {
             <div className="grid-col-4">
               <ul className="usa-list usa-list--unstyled">
                 <li className="margin-bottom-1">
+                  <a
+                    href={t("LtGovernorURL")}
+                    className="text-white"
+                    target="_blank"
+                    rel="noopener"
+                  >
+                    {t("LtGovernor")}
+                  </a>
+                </li>
+                <li className="margin-bottom-1">
                   <a href={t("faqsURL")} className="text-white" target="_blank" rel="noopener">
                     {t("faqs")}
                   </a>
