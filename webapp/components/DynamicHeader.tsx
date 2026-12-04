@@ -7,7 +7,6 @@ import { SessionHeader } from "./SessionHeader";
 export function DynamicHeader() {
   const pathname = usePathname();
 
-  // Show StatusCheckerHeader only on landing + missed-mailer page
   if (pathname === "/" || pathname === "/missed-mailer") {
     return <LandingHeader />;
   }
