@@ -3,7 +3,7 @@
     "status": "We could not file an ANCHOR benefit application on your behalf",
     "text": "We mailed you a letter confirming that the Division would file your ANCHOR benefit application on your behalf. However, the letter was returned back to us because the post office was unable to deliver to the mailing address we have on file."
   },
-  "mustFile": "You <bold>must</bold> file the <1>ANCHOR application</1> yourself by November 2, 2026.",
+  "mustFile": "The deadline to file an <1>ANCHOR application</1> was November 2, 2026. You may still file a late application to be considered for the benefit.",
   "applicationURL": "https://propertytaxreliefapp.nj.gov/",
   "faq": {
     "file_late_application": {
