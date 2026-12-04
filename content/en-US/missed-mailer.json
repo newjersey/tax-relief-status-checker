@@ -3,16 +3,17 @@
     "status": "We could not file an ANCHOR benefit application on your behalf",
     "text": "We mailed you a letter confirming that the Division would file your ANCHOR benefit application on your behalf. However, the letter was returned back to us because the post office was unable to deliver to the mailing address we have on file."
   },
-  "mustFile": "You <bold>must</bold> file the <1>ANCHOR application</1> yourself by November 2, 2026.",
+  "mustFile": "The deadline to file an <1>ANCHOR application</1> was November 2, 2026. You may still file a late application to be considered for the benefit.",
   "applicationURL": "https://propertytaxreliefapp.nj.gov/",
   "faq": {
-    "notAutofiled": {
-      "title": "Why was my ANCHOR benefit application not automatically filed for me?",
-      "content": "The Division is unable to automatically file your ANCHOR benefit application on your behalf if our ANCHOR Benefit Confirmation Letter is returned back to us by the post office."
-    },
-    "recentlyApplied": {
-      "title": "I recently applied for the ANCHOR benefit and I'm seeing the message: “We could not file an ANCHOR benefit application on your behalf.” What should I do?",
-      "content": "Since you recently applied on your own, allow up to 3 weeks for you application to be processed in our system. For paper applications it can take up to 12 weeks."
+    "file_late_application": {
+      "title": "What happens next if I file a late ANCHOR application?",
+      "content": {
+        "deadline": "The deadline to file an ANCHOR application was November 2, 2026. We will mail you a letter with instructions for sending proof of why you filed late.",
+        "for_example": "For example, if you were sick or injured, you could send:",
+        "doctor_letter": "A letter from your doctor with the dates of your illness or injury and how it kept you from filing on time, or",
+        "hospital_records": "Copies of hospital records that show you were sick or hospitalized"
+      }
     }
   }
 }
