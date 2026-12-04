@@ -74,7 +74,7 @@ export const useDataStore = () => {
     dataStore?.type === DataType.STATUS ? (dataStore.records[dataStore.currentYear] ?? null) : null;
 
   useEffect(() => {
-    if (pathname !== "/" && !record) {
+    if (pathname !== "/" && dataStore?.type !== DataType.MISSED_MAILER && !record) {
       router.replace("/");
     }
   }, [pathname, record, router]);

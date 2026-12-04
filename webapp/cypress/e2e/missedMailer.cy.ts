@@ -19,4 +19,5 @@ it("should route the user to the missingMailer page when missingMailer has API r
   });
   cy.contains("button", `Check Status`).click();
   cy.url().should("include", "/missed-mailer");
+  cy.contains("h3", "We could not file an ANCHOR benefit application on your behalf");
 });
